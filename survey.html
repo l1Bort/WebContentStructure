@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+</head>
+<body>
+
+    <h1>AI Knowledge Survey</h1>
+
+    <form action="#" method="post">
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="18"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br><br>
+
+        <label for="chatgpt_usage">How often do you use ChatGPT?</label>
+        <select id="chatgpt_usage" name="chatgpt_usage">
+            <option value="never">Never</option>
+            <option value="rarely">Rarely</option>
+            <option value="occasionally">Occasionally</option>
+            <option value="often">Often</option>
+            <option value="constantly">Constantly</option>
+        </select><br><br>
+
+        <label for="ai_benefits">Describe shortly your benefits from using AI:</label><br>
+        <textarea id="ai_benefits" name="ai_benefits" rows="4" cols="50" placeholder="Your thoughts..."></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
